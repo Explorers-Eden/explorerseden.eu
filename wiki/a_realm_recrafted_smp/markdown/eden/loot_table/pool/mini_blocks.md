@@ -2,11 +2,11 @@
 
 | Item | Stack Size | Pool | Weight | Chance |
 |:-----|:----------:|:----:|:------:|:------:|
-| <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.copper_bulb | 1 | 1 | 2 | 0.9% |
-| <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.exposed_copper_bulb | 1 | 1 | 2 | 0.9% |
-| <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.oxidized_copper_bulb | 1 | 1 | 2 | 0.9% |
-| <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.redstone_lamp | 1 | 1 | 2 | 0.9% |
-| <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.weathered_copper_bulb | 1 | 1 | 2 | 0.9% |
+| <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.copper_bulb | 1 | 1 | 2 | 0.8% |
+| <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.exposed_copper_bulb | 1 | 1 | 2 | 0.8% |
+| <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.oxidized_copper_bulb | 1 | 1 | 2 | 0.8% |
+| <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.redstone_lamp | 1 | 1 | 2 | 0.8% |
+| <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.weathered_copper_bulb | 1 | 1 | 2 | 0.8% |
 | <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.acacia_log | 1 | 1 | 1 | 0.4% |
 | <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.acacia_planks | 1 | 1 | 1 | 0.4% |
 | <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.amethyst_block | 1 | 1 | 1 | 0.4% |
@@ -31,6 +31,7 @@
 | <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.brown_concrete | 1 | 1 | 1 | 0.4% |
 | <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.bubble_coral_block | 1 | 1 | 1 | 0.4% |
 | <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.calcite | 1 | 1 | 1 | 0.4% |
+| <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.calcite_pillar | 1 | 1 | 1 | 0.4% |
 | <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.cartography_table | 1 | 1 | 1 | 0.4% |
 | <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.cherry_leaves | 1 | 1 | 1 | 0.4% |
 | <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.cherry_log | 1 | 1 | 1 | 0.4% |
@@ -39,6 +40,7 @@
 | <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.chiseled_bookshelf | 1 | 1 | 1 | 0.4% |
 | <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.chiseled_cinnabar | 1 | 1 | 1 | 0.4% |
 | <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.chiseled_nether_bricks | 1 | 1 | 1 | 0.4% |
+| <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.chiseled_packed_ice | 1 | 1 | 1 | 0.4% |
 | <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.chiseled_polished_blackstone | 1 | 1 | 1 | 0.4% |
 | <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.chiseled_stone_bricks | 1 | 1 | 1 | 0.4% |
 | <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.chiseled_sulfur | 1 | 1 | 1 | 0.4% |
@@ -139,6 +141,7 @@
 | <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.orange_poplar_leaves | 1 | 1 | 1 | 0.4% |
 | <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.oxidized_cut_copper | 1 | 1 | 1 | 0.4% |
 | <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.packed_ice | 1 | 1 | 1 | 0.4% |
+| <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.packed_ice_bricks | 1 | 1 | 1 | 0.4% |
 | <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.packed_mud | 1 | 1 | 1 | 0.4% |
 | <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.pale_moss_block | 1 | 1 | 1 | 0.4% |
 | <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.pale_oak_log | 1 | 1 | 1 | 0.4% |
@@ -151,6 +154,8 @@
 | <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.polished_basalt | 1 | 1 | 1 | 0.4% |
 | <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.polished_blackstone | 1 | 1 | 1 | 0.4% |
 | <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.polished_blackstone_bricks | 1 | 1 | 1 | 0.4% |
+| <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.polished_calcite | 1 | 1 | 1 | 0.4% |
+| <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.polished_calcite_bricks | 1 | 1 | 1 | 0.4% |
 | <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.polished_cinnabar | 1 | 1 | 1 | 0.4% |
 | <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.polished_deepslate | 1 | 1 | 1 | 0.4% |
 | <img src="https://explorerseden.eu/wiki/a_realm_recrafted_smp/images/items/minecraft/player_head.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> block.minecraft.polished_diorite | 1 | 1 | 1 | 0.4% |

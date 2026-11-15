@@ -197,6 +197,7 @@
 - Nether Protection
 - Night Protection
 - Anchor
+- Bane of Aquatic Mobs
 - Bane of Bosses
 - Bane of Endborn
 - Bane of Netherborn
@@ -297,6 +298,7 @@
 - Nether Protection
 - Night Protection
 - Anchor
+- Bane of Aquatic Mobs
 - Bane of Bosses
 - Bane of Endborn
 - Bane of Netherborn
@@ -395,6 +397,7 @@
 - Sticky Aura
 - Trial Aura
 - Anchor
+- Bane of Aquatic Mobs
 - Bane of Bosses
 - Bane of Endborn
 - Bane of Netherborn
@@ -491,6 +494,7 @@
 - Nether Protection
 - Night Protection
 - Anchor
+- Bane of Aquatic Mobs
 - Bane of Bosses
 - Bane of Endborn
 - Bane of Netherborn
