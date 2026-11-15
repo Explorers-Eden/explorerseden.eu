@@ -202,6 +202,7 @@ There is one loot table used in this structure:
 - Nether Protection
 - Night Protection
 - Anchor
+- Bane of Aquatic Mobs
 - Bane of Bosses
 - Bane of Endborn
 - Bane of Netherborn
@@ -302,6 +303,7 @@ There is one loot table used in this structure:
 - Nether Protection
 - Night Protection
 - Anchor
+- Bane of Aquatic Mobs
 - Bane of Bosses
 - Bane of Endborn
 - Bane of Netherborn
@@ -400,6 +402,7 @@ There is one loot table used in this structure:
 - Sticky Aura
 - Trial Aura
 - Anchor
+- Bane of Aquatic Mobs
 - Bane of Bosses
 - Bane of Endborn
 - Bane of Netherborn
@@ -496,6 +499,7 @@ There is one loot table used in this structure:
 - Nether Protection
 - Night Protection
 - Anchor
+- Bane of Aquatic Mobs
 - Bane of Bosses
 - Bane of Endborn
 - Bane of Netherborn
