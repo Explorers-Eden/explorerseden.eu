@@ -12,7 +12,7 @@
 | <img src="https://explorerseden.eu/wiki/enchantments_encore/images/items/minecraft/echo_shard.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> Echo Shard | 1 - 3 | 1 | 4 | 4.3% |
 | <img src="https://explorerseden.eu/wiki/enchantments_encore/images/items/minecraft/amethyst_shard.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> Amethyst Shard | 1 - 15 | 1 | 3 | 3.2% |
 | <img src="https://explorerseden.eu/wiki/enchantments_encore/images/items/minecraft/candle.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> Candle | 1 - 4 | 1 | 3 | 3.2% |
-| Chiseled Soulshale | 1 | 1 | 3 | 3.2% |
+| <img src="https://explorerseden.eu/wiki/enchantments_encore/images/items/minecraft/chiseled_soulshale.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> Chiseled Soulshale | 1 | 1 | 3 | 3.2% |
 | <img src="https://explorerseden.eu/wiki/enchantments_encore/images/items/minecraft/enchanted_book.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> Enchanted Book (#enchantencore:treasure) | 1 | 1 | 3 | 3.2% |
 | <img src="https://explorerseden.eu/wiki/enchantments_encore/images/items/minecraft/enchanted_book.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> Enchanted Book (Swift Sneak) | 1 | 1 | 3 | 3.2% |
 | <img src="https://explorerseden.eu/wiki/enchantments_encore/images/items/minecraft/experience_bottle.png" height="16" style="vertical-align:middle; image-rendering:pixelated"> Experience Bottle | 1 - 3 | 1 | 3 | 3.2% |

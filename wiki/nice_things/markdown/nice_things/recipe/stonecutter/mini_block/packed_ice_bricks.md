@@ -1,4 +1,4 @@
-# Player Head
+# Packed Ice Bricks
 
 **Type:** Stonecutting
 
@@ -6,4 +6,4 @@
 
 **Input:** Packed Ice Bricks
 
-**Result:** Player Head ×4
+**Result:** Packed Ice Bricks ×4

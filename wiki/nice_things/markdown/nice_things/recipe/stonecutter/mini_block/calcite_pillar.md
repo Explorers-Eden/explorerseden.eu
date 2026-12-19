@@ -1,4 +1,4 @@
-# Player Head
+# Calcite Pillar
 
 **Type:** Stonecutting
 
@@ -6,4 +6,4 @@
 
 **Input:** Calcite Pillar
 
-**Result:** Player Head ×4
+**Result:** Calcite Pillar ×4

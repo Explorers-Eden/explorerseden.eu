@@ -1,4 +1,4 @@
-# Player Head
+# Polished Calcite Bricks
 
 **Type:** Stonecutting
 
@@ -6,4 +6,4 @@
 
 **Input:** Polished Calcite Bricks
 
-**Result:** Player Head ×4
+**Result:** Polished Calcite Bricks ×4

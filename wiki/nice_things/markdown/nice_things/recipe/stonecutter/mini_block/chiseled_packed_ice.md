@@ -1,4 +1,4 @@
-# Player Head
+# Chiseled Packed Ice
 
 **Type:** Stonecutting
 
@@ -6,4 +6,4 @@
 
 **Input:** Chiseled Packed Ice
 
-**Result:** Player Head ×4
+**Result:** Chiseled Packed Ice ×4

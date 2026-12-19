@@ -1,4 +1,4 @@
-# Player Head
+# Polished Calcite
 
 **Type:** Stonecutting
 
@@ -6,4 +6,4 @@
 
 **Input:** Polished Calcite
 
-**Result:** Player Head ×4
+**Result:** Polished Calcite ×4
