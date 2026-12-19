@@ -12,7 +12,7 @@
 # fallback matters for a new version.
 
 # Absolute fallback version when no release_infos.yml is found in a repo
-latest: '26.3'
+latest: '26.4.1'
 
 # MC version → data pack format number.
 # Verified against misode/mcmeta pack.mcmeta.
@@ -34,6 +34,8 @@ data_pack_formats:
   '26.1.2':  101
   '26.2':  107.1
   '26.3':  121
+  '26.4':  129
+  '26.4.1':  129
 
 # MC version → resource pack format number.
 # Verified against misode/mcmeta -assets tags.
@@ -55,3 +57,5 @@ resource_pack_formats:
   '26.1.2':  84
   '26.2':  88
   '26.3':  97.1
+  '26.4':  104
+  '26.4.1':  104
