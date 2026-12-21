@@ -1,6 +1,6 @@
 <main id="page-top" class="ee-shell cfg-shell">
 
-  <?php ee_head_open(['img' => 'configurator_title.png', 'alt' => "Explorer's Eden Data Pack Configurator", 'sub' => 'Upload a data pack and tune it to your world - then download the changed pack.']) ?>
+  <?php ee_head_open(['img' => 'configurator_title.png', 'alt' => "Explorer's Eden Data Pack Configurator"]) ?>
   </header>
 
   <!-- Upload zone - visible until a ZIP is loaded -->

@@ -3,7 +3,7 @@ $activeDatapack = isset($_GET['datapack']) ? trim($_GET['datapack']) : '';
 ?>
 <main id="page-top" class="ee-shell translate-page" data-active-datapack="<?= htmlspecialchars($activeDatapack, ENT_QUOTES) ?>">
 
-  <?php ee_head_open(['img' => 'translations_title.png', 'alt' => "Explorer's Eden Translations", 'sub' => 'Vote on the suggestions others made - the best translation for each string wins.']) ?>
+  <?php ee_head_open(['img' => 'translations_title.png', 'alt' => "Explorer's Eden Translations"]) ?>
   </header>
 
   <aside class="ee-alert translate-discord-notice" id="translate-discord-notice" aria-label="Discord membership required">

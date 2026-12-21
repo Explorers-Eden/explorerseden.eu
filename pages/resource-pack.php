@@ -1,6 +1,6 @@
 <main id="page-top" class="ee-shell ee-shell--narrow rp-main">
 
-  <?php ee_head_open(['img' => 'resourcepack_title.png', 'alt' => 'Resource Pack Assembler', 'sub' => 'Pick your Minecraft version and the data packs you use - we build one resource pack with all their textures.']) ?>
+  <?php ee_head_open(['img' => 'resourcepack_title.png', 'alt' => 'Resource Pack Assembler']) ?>
   </header>
 
   <section class="ee-panel" id="rp-step1">

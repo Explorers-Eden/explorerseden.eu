@@ -7,7 +7,7 @@
 <script>window.EXPLORERS_EDEN_ENCHANTMENTS = <?= json_encode($enchantmentsRow['data']) ?>;</script>
 <?php endif; ?>
 <main id="page-top" class="ee-shell ee-shell--wide ench-shell">
-    <?php ee_head_open(['img' => 'enchantments_title.png', 'alt' => "Explorer's Eden Enchantments", 'sub' => 'Every enchantment our data packs add - what it does, where it applies and where to find it.']) ?>
+    <?php ee_head_open(['img' => 'enchantments_title.png', 'alt' => "Explorer's Eden Enchantments"]) ?>
       <div class="ee-toolbar" role="search">
         <label class="ee-search">
           <span class="sr-only">Search enchantments</span>

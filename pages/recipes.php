@@ -1,5 +1,5 @@
 <main id="page-top" class="ee-shell ee-shell--wide recipes-shell">
-  <?php ee_head_open(['img' => 'recipes_title.png', 'alt' => "Explorer's Eden Recipes", 'sub' => 'Every crafting, smelting and smithing recipe our data packs add.']) ?>
+  <?php ee_head_open(['img' => 'recipes_title.png', 'alt' => "Explorer's Eden Recipes"]) ?>
     <div class="ee-toolbar" role="search">
       <label class="ee-search">
         <span class="sr-only">Search recipes</span>

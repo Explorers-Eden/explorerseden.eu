@@ -1,6 +1,6 @@
 <main id="page-top" class="ee-shell log-shell">
 
-  <?php ee_head_open(['img' => 'loginspector_title.png', 'alt' => 'Log Inspector', 'sub' => 'Get a plain-English summary of what went wrong in a Minecraft log - and how to fix it.']) ?>
+  <?php ee_head_open(['img' => 'loginspector_title.png', 'alt' => 'Log Inspector']) ?>
   </header>
 
   <section class="log-upload-section" id="log-upload-section">

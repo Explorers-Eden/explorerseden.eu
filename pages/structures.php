@@ -1,5 +1,5 @@
 <main id="page-top" class="ee-shell ee-shell--wide structures-shell">
-  <?php ee_head_open(['img' => 'structures_title.png', 'alt' => "Explorer's Eden Structures", 'sub' => 'Walk through every structure our data packs add, right in your browser.']) ?>
+  <?php ee_head_open(['img' => 'structures_title.png', 'alt' => "Explorer's Eden Structures"]) ?>
     <div class="ee-toolbar" role="search">
       <label class="ee-search">
         <span class="sr-only">Search structures</span>

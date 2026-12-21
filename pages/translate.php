@@ -4,7 +4,7 @@ $showMine = isset($_GET['mine']) && $activeDatapack === '';
 ?>
 <main id="page-top" class="ee-shell translate-page" data-active-datapack="<?= htmlspecialchars($activeDatapack, ENT_QUOTES) ?>" data-show-mine="<?= $showMine ? '1' : '' ?>">
 
-  <?php ee_head_open(['img' => 'translations_title.png', 'alt' => "Explorer's Eden Translations", 'sub' => 'Help translate our data packs - the community votes on every suggestion.']) ?>
+  <?php ee_head_open(['img' => 'translations_title.png', 'alt' => "Explorer's Eden Translations"]) ?>
   </header>
 
   <aside class="ee-alert translate-discord-notice" id="translate-discord-notice" aria-label="Discord membership required">

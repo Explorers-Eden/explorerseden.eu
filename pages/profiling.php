@@ -1,6 +1,6 @@
 <main id="page-top" class="ee-shell prof-shell">
 
-  <?php ee_head_open(['img' => 'profiling_title.png', 'alt' => "Explorer's Eden Profiling Inspector", 'sub' => 'Turn a Minecraft profiling report into a clear breakdown of what slows your world down.']) ?>
+  <?php ee_head_open(['img' => 'profiling_title.png', 'alt' => "Explorer's Eden Profiling Inspector"]) ?>
   </header>
 
   <section class="prof-upload-section" id="prof-upload-section">
