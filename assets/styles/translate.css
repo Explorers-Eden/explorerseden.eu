@@ -375,6 +375,7 @@
    __author is present, so 4- and 5-column layouts both size correctly. */
 .translate-suggestions-table__body { white-space: pre-line; }
 
+.translate-suggestions-table__votes .translate-suggestion__approve,
 .translate-suggestions-table__votes .translate-suggestion__delete,
 .translate-suggestions-table__votes .translate-suggestion__edit {
   margin-top: 4px;
@@ -637,6 +638,7 @@
 
 .translate-empty--inline { padding: .5rem 0; }
 
+.translate-suggestion__approve,
 .translate-suggestion__delete,
 .translate-suggestion__edit {
   align-self: center;
@@ -651,6 +653,7 @@
 
 .translate-suggestion__delete:hover { color: #ff8b8b; }
 .translate-suggestion__edit:hover { color: var(--accent); }
+.translate-suggestion__approve:hover { color: #7be08b; }
 
 .translate-edit-form {
   display: flex;

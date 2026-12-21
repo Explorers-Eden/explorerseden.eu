@@ -18,6 +18,7 @@ const path = require('path');
 const crypto = require('crypto');
 const { execFileSync } = require('child_process');
 const { Client } = require('pg');
+const { looksLikeEnglishCopy, buildEnglishVocab } = require('./lib/english-copy');
 
 const cwd = process.cwd(); // the repo checkout (cloneDir), set by the orchestrator
 const slug = process.env.WIKI_DATAPACK_SLUG;
@@ -209,6 +210,7 @@ async function main() {
       // activity. Batched per locale file: one lookup for which candidate
       // keys already have a suggestion, one bulk insert for the rest.
       const localeFiles = fs.readdirSync(langDir).filter(f => f.endsWith('.json') && f !== 'en_us.json');
+      const englishVocab = buildEnglishVocab(Object.values(enUs).filter(v => typeof v === 'string'));
       console.log(`[${elapsed()}] ${namespace}: seeding ${localeFiles.length} locale file(s)...`);
       let suggestionsSeeded = 0;
 
@@ -221,14 +223,16 @@ async function main() {
         const candidates = [];
         for (const [keyPath, value] of Object.entries(translated)) {
           if (typeof value !== 'string' || value.trim() === '') continue;
-          // Identical to the English source means untranslated - either
-          // Crowdin never got to it, or (since export-translations.js fills
-          // empty/missing managed keys with the English text rather than
-          // shipping them blank) it's our own placeholder fill. Either way
-          // it isn't a real translation and must not be seeded as one, or
-          // this key/locale would wrongly stop looking "fresh" and lose the
-          // auto-accept grace period for the first real suggestion.
-          if (value === enUs[keyPath]) continue;
+          // English text means untranslated - either Crowdin never got to
+          // it, or (since export-translations.js fills empty/missing managed
+          // keys with the English text rather than shipping them blank) it's
+          // our own placeholder fill. That includes OLD English that no
+          // longer matches the current source exactly (see
+          // lib/english-copy.js). It isn't a real translation and must not be
+          // seeded as one, or this key/locale would wrongly stop looking
+          // "fresh" and lose the auto-accept grace period for the first real
+          // suggestion.
+          if (looksLikeEnglishCopy(value, enUs[keyPath], localeCode, englishVocab)) continue;
           const keyId = keyIdByPath.get(keyPath);
           if (!keyId) continue;
           candidates.push({ keyId, value, sourceHash: hashByPath.get(keyPath) });

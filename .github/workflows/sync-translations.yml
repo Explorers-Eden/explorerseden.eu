@@ -43,6 +43,10 @@ jobs:
       - name: Apply pending schema migrations
         shell: bash
         run: node tools/scripts/db-migrate.js
+      - name: Withdraw imported translations that are really English
+        # Report only during dry runs (the script reads DRY_RUN itself).
+        shell: bash
+        run: node tools/scripts/cleanup-english-imports.js --apply
       - name: Export accepted translations to data pack repos
         shell: bash
         run: node tools/scripts/export-translations.js

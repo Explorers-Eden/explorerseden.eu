@@ -12,6 +12,7 @@ const fs = require('fs');
 const path = require('path');
 const { execFileSync } = require('child_process');
 const { Client } = require('pg');
+const { looksLikeEnglishCopy, buildEnglishVocab } = require('./lib/english-copy');
 
 const workflowRoot = process.cwd();
 const cloneRoot = path.join(workflowRoot, '.cache', 'translation-sync-repos');
@@ -153,12 +154,19 @@ function readJsonSafe(file) {
 // (see the identical-to-source guard in import-translation-keys.js's
 // bootstrap-seed step) - otherwise a key's first real community suggestion
 // would wrongly stop counting as "fresh" for the auto-accept grace period.
-function mergeLangFile(existing, managedKeys, acceptedByKeyPath) {
+//
+// The same fill replaces a value that is English text but not the CURRENT
+// English (an outdated copy left from Crowdin, see lib/english-copy.js), so
+// untranslated strings always show today's English, not an old version.
+function mergeLangFile(existing, managedKeys, acceptedByKeyPath, localeCode, englishVocab) {
   const merged = {};
   for (const [key, value] of Object.entries(existing)) {
     if (acceptedByKeyPath.has(key)) {
       merged[key] = acceptedByKeyPath.get(key);
-    } else if (managedKeys.has(key) && (typeof value !== 'string' || value.trim() === '')) {
+    } else if (managedKeys.has(key) && (
+      typeof value !== 'string' || value.trim() === ''
+      || looksLikeEnglishCopy(value, managedKeys.get(key), localeCode, englishVocab)
+    )) {
       merged[key] = managedKeys.get(key);
     } else {
       merged[key] = value;
@@ -210,6 +218,7 @@ async function main() {
         );
         const managedKeys = new Map(keysRes.rows.map(r => [r.key_path, r.source_text]));
         const keyIdToPath = new Map(keysRes.rows.map(r => [r.id, r.key_path]));
+        const englishVocab = buildEnglishVocab(managedKeys.values());
 
         for (const locale of locales) {
           const acceptedRes = await client.query(`
@@ -229,7 +238,7 @@ async function main() {
           );
 
           const existing = readJsonSafe(langFile);
-          const merged = mergeLangFile(existing, managedKeys, acceptedByKeyPath);
+          const merged = mergeLangFile(existing, managedKeys, acceptedByKeyPath, locale, englishVocab);
 
           const nextContent = JSON.stringify(merged, null, 4) + '\n';
           const prevContent = fileExists ? fs.readFileSync(langFile, 'utf8') : null;

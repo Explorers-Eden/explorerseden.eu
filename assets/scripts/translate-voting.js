@@ -143,6 +143,9 @@
     const deleteBtn = canDelete
       ? `<button type="button" class="translate-suggestion__delete" data-suggestion-id="${s.id}" data-delete-endpoint="${esc(deleteEndpoint)}" title="Delete this suggestion"><i class="bi bi-trash3" aria-hidden="true"></i></button>`
       : '';
+    const approveBtn = isAdmin()
+      ? `<button type="button" class="translate-suggestion__approve" data-suggestion-id="${s.id}" title="Approve (admin): make this the accepted translation now"><i class="bi bi-check2-circle" aria-hidden="true"></i></button>`
+      : '';
     const voteDisabled = !me.loggedIn ? 'disabled title="Log in to vote"' : '';
     const upActive = s.myVote === 1 ? 'is-active' : '';
     const downActive = s.myVote === -1 ? 'is-active' : '';
@@ -165,6 +168,7 @@
             <span class="translate-suggestion__score">${s.netScore}</span>
             <button type="button" class="translate-vote-btn translate-vote-btn--down ${downActive}" data-value="-1" ${voteDisabled}><i class="bi bi-caret-down-fill"></i></button>
           </div>
+          ${approveBtn}
           ${editBtn}
           ${deleteBtn}
         </td>
@@ -176,6 +180,22 @@
     if (!confirm('Delete this suggestion? This can\'t be undone.')) return false;
     try {
       await fetchJson(endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'X-CSRF-Token': me.csrfToken || '' },
+        body: JSON.stringify({ suggestion_id: suggestionId }),
+      });
+      return true;
+    } catch (err) {
+      alert(err.message);
+      return false;
+    }
+  }
+
+  // Admin shortcut for the same result as reaching the vote threshold.
+  async function approveSuggestion(suggestionId) {
+    if (!confirm('Approve this suggestion? It replaces the current translation.')) return false;
+    try {
+      await fetchJson('/translate/api/admin-approve-suggestion.php', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'X-CSRF-Token': me.csrfToken || '' },
         body: JSON.stringify({ suggestion_id: suggestionId }),
@@ -268,6 +288,11 @@
       </div>
     `;
 
+    list.querySelectorAll('.translate-suggestion__approve').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        if (await approveSuggestion(Number(btn.dataset.suggestionId))) loadDetail();
+      });
+    });
     list.querySelectorAll('.translate-suggestion__delete').forEach((btn) => {
       btn.addEventListener('click', async () => {
         if (await withdrawSuggestion(Number(btn.dataset.suggestionId), btn.dataset.deleteEndpoint)) loadDetail();

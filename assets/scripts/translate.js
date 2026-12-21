@@ -202,6 +202,7 @@
     const deleteBtn = suggestion.isMine
       ? `<button type="button" class="translate-suggestion__delete" data-suggestion-id="${suggestion.id}" title="Delete your suggestion"><i class="bi bi-trash3" aria-hidden="true"></i></button>`
       : '';
+    const approveBtn = isAdmin() ? approveButtonHtml(suggestion.id) : '';
 
     return `
       <div class="translate-suggestion" data-suggestion-id="${suggestion.id}">
@@ -214,10 +215,35 @@
           <p class="translate-suggestion__text">${escRaw(suggestion.body)}</p>
           <p class="translate-suggestion__meta">by ${esc(suggestion.author)} · ${relativeTimeLabel(suggestion.createdAt)}${isFollowUp ? '' : ` · ${timeRemainingLabel(suggestion.createdAt)}`}${votesNeededLabel(suggestion.netScore) ? ` · ${votesNeededLabel(suggestion.netScore)}` : ''}</p>
         </div>
+        ${approveBtn}
         ${editBtn}
         ${deleteBtn}
       </div>
     `;
+  }
+
+  function isAdmin() {
+    return Boolean(me.loggedIn && me.user && me.user.role === 'admin');
+  }
+
+  function approveButtonHtml(suggestionId) {
+    return `<button type="button" class="translate-suggestion__approve" data-suggestion-id="${suggestionId}" title="Approve (admin): make this the accepted translation now"><i class="bi bi-check2-circle" aria-hidden="true"></i></button>`;
+  }
+
+  // Admin shortcut for the same result as reaching the vote threshold.
+  async function approveSuggestion(suggestionId) {
+    if (!confirm('Approve this suggestion? It replaces the current translation.')) return false;
+    try {
+      await fetchJson('/translate/api/admin-approve-suggestion.php', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'X-CSRF-Token': me.csrfToken || '' },
+        body: JSON.stringify({ suggestion_id: suggestionId }),
+      });
+      return true;
+    } catch (err) {
+      alert(err.message);
+      return false;
+    }
   }
 
   async function withdrawSuggestion(suggestionId, endpoint = '/translate/api/withdraw.php') {
@@ -409,6 +435,16 @@
           openModal(keyId);
         } catch (err) {
           alert(err.message);
+        }
+      });
+    });
+
+    modalList.querySelectorAll('.translate-suggestion__approve').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const keyId = openModalKeyId;
+        if (await approveSuggestion(Number(btn.dataset.suggestionId))) {
+          await loadStrings();
+          openModal(keyId);
         }
       });
     });
