@@ -18,7 +18,7 @@
   margin: 0;
   padding: 18px 22px;
   color: var(--muted);
-  font-weight: 700;
+  font-weight: var(--fw-medium);
   border-radius: var(--r-xl);
   background: rgba(5,7,13,.48);
   border: 1px solid rgba(255,255,255,.1);
@@ -30,9 +30,9 @@
   gap: 12px;
   padding: 20px 22px;
   border-radius: var(--r-xl);
-  background: rgba(5,7,13,.48);
-  border: 1px solid rgba(255,255,255,.1);
-  box-shadow: 0 14px 34px rgba(0,0,0,.28), inset 0 1px 0 rgba(255,255,255,.07);
+  background: var(--glow), var(--surface-panel);
+  border: 2px solid var(--edge);
+  box-shadow: var(--shadow-panel);
   backdrop-filter: blur(12px);
 }
 
@@ -40,10 +40,8 @@
 .overview-status__players-card h2 {
   margin: 0;
   color: #fff;
-  font-size: 13px;
-  font-weight: 900;
-  letter-spacing: .02em;
-  text-transform: uppercase;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-bold);
   opacity: .72;
 }
 
@@ -61,15 +59,14 @@
   width: fit-content;
   padding: 8px 14px;
   border-radius: var(--r-pill);
-  font-weight: 900;
-  font-size: 13px;
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-sm);
   letter-spacing: .01em;
-  background: rgba(255,255,255,.06);
-  border: 1px solid rgba(255,255,255,.14);
-}
+  background: var(--slot);
+  border: 0; box-shadow: var(--bevel-in);}
 
 .overview-status__badge i {
-  font-size: 9px;
+  font-size: var(--fs-2xs);
 }
 
 .overview-status__badge.is-online {
@@ -93,8 +90,8 @@
 .overview-status__motd {
   margin: 0;
   color: rgba(233,240,250,.86);
-  font-size: 13px;
-  font-weight: 700;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
   line-height: 1.5;
 }
 
@@ -110,8 +107,8 @@
   align-items: center;
   gap: 6px;
   color: rgba(239,247,255,.88);
-  font-size: 12px;
-  font-weight: 850;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-bold);
   padding: 7px 11px;
   border-radius: var(--r-md);
   background: rgba(5,7,13,.34);
@@ -128,9 +125,9 @@
   gap: 12px;
   padding: 20px 22px;
   border-radius: var(--r-xl);
-  background: rgba(5,7,13,.48);
-  border: 1px solid rgba(255,255,255,.1);
-  box-shadow: 0 14px 34px rgba(0,0,0,.28), inset 0 1px 0 rgba(255,255,255,.07);
+  background: var(--glow), var(--surface-panel);
+  border: 2px solid var(--edge);
+  box-shadow: var(--shadow-panel);
   backdrop-filter: blur(12px);
 }
 
@@ -156,8 +153,8 @@
   border-radius: var(--r-pill);
   background: rgba(5,7,13,.4);
   border: 1px solid rgba(255,255,255,.1);
-  font-size: 12px;
-  font-weight: 750;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
   white-space: nowrap;
 }
 
@@ -172,8 +169,8 @@
 .overview-status__players-empty {
   margin: 0;
   color: var(--muted);
-  font-size: 13px;
-  font-weight: 700;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
 }
 
 @media (max-width: 720px) {
@@ -202,25 +199,26 @@
 .overview-box {
   padding: 22px 26px;
   border-radius: var(--r-xl);
-  border: 1px solid rgba(255,255,255,.1);
-  background:
-    linear-gradient(135deg, rgba(10,12,22,.58), rgba(3,5,10,.64)),
-    rgba(5,7,13,.42);
-  box-shadow: 0 16px 40px rgba(0,0,0,.3), inset 0 1px 0 rgba(255,255,255,.07);
+  border: 2px solid var(--edge);
+  background: var(--glow), var(--surface-panel);
+  box-shadow: var(--shadow-panel);
 }
 
 .overview-box :is(h1, h2, h3, h4, h5, h6) {
   margin: 0 0 14px;
   padding-bottom: 10px;
-  color: #fff;
-  border-bottom: 1px solid rgba(255,255,255,.14);
-  letter-spacing: -.01em;
+  color: var(--text);
+  border-bottom: 2px solid var(--edge);
+  box-shadow: 0 1px 0 rgba(255,255,255,.05);
 }
 
 .overview-box :is(h1, h2, h3, h4, h5, h6):first-child {
   margin-top: 0;
 }
 
+/* long prose stays readable on wide screens */
+.overview-box p,
+.overview-box li { max-width: 120ch; }
 .overview-box p,
 .overview-box li {
   color: rgba(233,240,250,.92);
@@ -279,10 +277,10 @@
   overflow: hidden;
   border-radius: var(--r-md);
   border: 1px solid var(--line-faint);
-  font-size: 13px;
+  font-size: var(--fs-sm);
 }
 .overview-box th,
 .overview-box td { padding: 8px 12px; text-align: left; border-bottom: 1px solid var(--line-faint); }
-.overview-box th { color: var(--accent); background: rgba(0,0,0,.25); font-size: 11px; font-weight: 900; letter-spacing: .06em; text-transform: uppercase; }
+.overview-box th { color: var(--accent); background: rgba(0,0,0,.25); font-size: var(--fs-xs); font-weight: var(--fw-bold); }
 .overview-box tr:last-child td { border-bottom: 0; }
 .overview-box td:not(:first-child) { font-variant-numeric: tabular-nums; }

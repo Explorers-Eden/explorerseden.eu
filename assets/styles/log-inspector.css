@@ -24,16 +24,16 @@
   gap: 12px;
   padding: 18px 22px;
   border-radius: var(--r-xl);
-  border: 1px solid var(--line-soft);
-  background: var(--surface-panel);
+  border: 2px solid var(--edge);
+  background: var(--glow), var(--surface-panel);
   box-shadow: var(--shadow-panel);
   backdrop-filter: blur(14px);
 }
 .log-banner-title {
   margin: 0;
   color: #fff;
-  font-size: 18px;
-  font-weight: 900;
+  font-size: var(--fs-md);
+  font-weight: var(--fw-bold);
   overflow-wrap: anywhere;
 }
 .log-banner-meta {
@@ -51,8 +51,8 @@
   background: rgba(255,255,255,.07);
   border: 1px solid rgba(255,255,255,.12);
   color: rgba(255,255,255,.9);
-  font-size: 12px;
-  font-weight: 800;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-bold);
 }
 .log-tag .bi { color: var(--accent); }
 
@@ -70,31 +70,29 @@
   gap: 6px;
   padding: 16px 18px;
   border-radius: var(--r-lg);
-  border: 1px solid var(--line-soft);
-  background: var(--surface-panel);
+  border: 2px solid var(--edge);
+  background: var(--glow), var(--surface-panel);
   box-shadow: var(--shadow-panel);
   backdrop-filter: blur(14px);
   overflow: hidden;
 }
 .log-stat-label {
   color: var(--muted);
-  font-size: 11px;
-  font-weight: 900;
-  letter-spacing: .08em;
-  text-transform: uppercase;
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-bold);
 }
 .log-stat-value {
   color: #fff;
   font-size: clamp(15px, 11cqi, 28px);
-  font-weight: 900;
+  font-weight: var(--fw-bold);
   line-height: 1.1;
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
 .log-stat-sub {
   color: var(--muted);
-  font-size: 12px;
-  font-weight: 700;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
   overflow-wrap: anywhere;
 }
 
@@ -103,8 +101,8 @@
   --tone: var(--accent);
   padding: 0 22px 20px;
   border-radius: var(--r-xl);
-  border: 1px solid var(--line-soft);
-  background: var(--surface-panel);
+  border: 2px solid var(--edge);
+  background: var(--glow), var(--surface-panel);
   box-shadow: var(--shadow-panel);
   backdrop-filter: blur(14px);
   min-width: 0;
@@ -119,8 +117,8 @@
   padding: 16px 22px;
   border-bottom: 1px solid var(--line-faint);
   color: #fff;
-  font-size: 15px;
-  font-weight: 900;
+  font-size: var(--fs-base);
+  font-weight: var(--fw-bold);
   letter-spacing: 0;
   text-transform: none;
   user-select: none;
@@ -136,7 +134,7 @@
   width: 36px;
   height: 36px;
   border-radius: var(--r-md);
-  font-size: 16px;
+  font-size: var(--fs-md);
   color: var(--tone);
   background: color-mix(in srgb, var(--tone) 18%, rgba(5,7,13,.62));
   border: 1px solid color-mix(in srgb, var(--tone) 42%, rgba(255,255,255,.14));
@@ -144,7 +142,7 @@
 .log-summary-caret {
   margin-left: auto;
   color: var(--muted);
-  font-size: 12px;
+  font-size: var(--fs-sm);
   opacity: .7;
   transition: transform var(--ease);
 }
@@ -173,14 +171,14 @@ details.log-card:not([open]) .log-card-summary { margin-bottom: 0; border-bottom
   gap: 10px;
   padding: 12px 16px;
   border-radius: var(--r-md);
-  font-size: 14px;
-  font-weight: 600;
+  font-size: var(--fs-base);
+  font-weight: var(--fw-semi);
   line-height: 1.5;
   color: var(--muted);
 }
 
-.log-tips-verdict .bi { font-size: 18px; line-height: 1.3; flex-shrink: 0; }
-.log-tips-verdict strong { color: var(--text); font-weight: 800; }
+.log-tips-verdict .bi { font-size: var(--fs-md); line-height: 1.3; flex-shrink: 0; }
+.log-tips-verdict strong { color: var(--text); font-weight: var(--fw-bold); }
 .log-tips-verdict.ok    { background: rgba(111, 232, 155, .08); }
 .log-tips-verdict.ok .bi { color: #6fe89b; }
 .log-tips-verdict.error { background: rgba(255, 80, 80, .08); }
@@ -197,10 +195,8 @@ details.log-card:not([open]) .log-card-summary { margin-bottom: 0; border-bottom
   flex-wrap: wrap;
   align-items: center;
   gap: 4px 8px;
-  font-size: 13px;
-  font-weight: 800;
-  letter-spacing: .04em;
-  text-transform: uppercase;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-bold);
 }
 
 .log-tip-group.error .log-tip-group-head { color: #ff9090; }
@@ -211,13 +207,13 @@ details.log-card:not([open]) .log-card-summary { margin-bottom: 0; border-bottom
   padding: 1px 8px;
   border-radius: var(--r-pill);
   background: rgba(255,255,255,.08);
-  font-size: 12px;
+  font-size: var(--fs-sm);
 }
 
 .log-tip-group-hint {
   flex-basis: 100%;
-  font-size: 13px;
-  font-weight: 600;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semi);
   letter-spacing: 0;
   text-transform: none;
   color: rgba(255,255,255,.5);
@@ -252,7 +248,7 @@ details.log-card:not([open]) .log-card-summary { margin-bottom: 0; border-bottom
 }
 
 .log-tip-icon {
-  font-size: 18px;
+  font-size: var(--fs-md);
   flex-shrink: 0;
   margin-top: 1px;
   line-height: 1;
@@ -272,8 +268,8 @@ details.log-card:not([open]) .log-card-summary { margin-bottom: 0; border-bottom
 }
 
 .log-tip-title {
-  font-size: 15px;
-  font-weight: 800;
+  font-size: var(--fs-base);
+  font-weight: var(--fw-bold);
   color: var(--text);
   line-height: 1.3;
 }
@@ -282,8 +278,8 @@ details.log-card:not([open]) .log-card-summary { margin-bottom: 0; border-bottom
   display: grid;
   grid-template-columns: 124px 1fr;
   gap: 2px 12px;
-  font-size: 13px;
-  font-weight: 600;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semi);
   color: var(--muted);
   line-height: 1.5;
 }
@@ -291,10 +287,8 @@ details.log-card:not([open]) .log-card-summary { margin-bottom: 0; border-bottom
 .log-tip-how { color: var(--text); }
 
 .log-tip-label {
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: .05em;
-  text-transform: uppercase;
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-bold);
   color: rgba(255,255,255,.45);
   padding-top: 2px;
   white-space: nowrap;
@@ -315,14 +309,12 @@ details.log-card:not([open]) .log-card-summary { margin-bottom: 0; border-bottom
   display: flex;
   align-items: center;
   gap: 6px;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: .05em;
-  text-transform: uppercase;
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-bold);
   color: rgba(255,255,255,.45);
 }
 
-.log-tip-sources-label .bi { color: var(--accent); font-size: 13px; }
+.log-tip-sources-label .bi { color: var(--accent); font-size: var(--fs-sm); }
 
 .log-chip-list {
   display: flex;
@@ -342,20 +334,20 @@ details.log-card:not([open]) .log-card-summary { margin-bottom: 0; border-bottom
   border-radius: var(--r-sm);
   background: rgba(255,255,255,.07);
   border: 1px solid rgba(255,255,255,.08);
-  font-size: 12px;
+  font-size: var(--fs-sm);
   line-height: 1.4;
 }
 
 .log-chip[hidden] { display: none; }
 
 .log-chip-name {
-  font-weight: 800;
+  font-weight: var(--fw-bold);
   color: var(--text);
   overflow-wrap: anywhere;
 }
 
 .log-chip-note {
-  font-weight: 600;
+  font-weight: var(--fw-semi);
   color: rgba(255,255,255,.5);
   overflow-wrap: anywhere;
 }
@@ -366,8 +358,8 @@ details.log-card:not([open]) .log-card-summary { margin-bottom: 0; border-bottom
   border: 0;
   background: none;
   font: inherit;
-  font-size: 12px;
-  font-weight: 800;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-bold);
   color: var(--accent);
   cursor: pointer;
 }
@@ -400,15 +392,14 @@ details.log-card:not([open]) .log-card-summary { margin-bottom: 0; border-bottom
   display: inline-flex;
   padding: 1px 7px;
   border-radius: var(--r-sm);
-  border: 1px solid rgba(255,255,255,.1);
-  background: rgba(255,255,255,.05);
-  font-family: 'Courier New', Courier, monospace;
-  font-size: 11.5px;
-  font-weight: 700;
+  border: 0;
+  background: var(--slot);
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-medium);
   line-height: 1.5;
   color: var(--accent);
-  cursor: pointer;
-}
+  cursor: pointer; box-shadow: var(--bevel-in);}
 
 .log-line-ref:hover { background: rgba(182, 200, 255, .14); border-color: rgba(182, 200, 255, .3); }
 .log-line-ref[hidden] { display: none; }
@@ -417,9 +408,8 @@ details.log-card:not([open]) .log-card-summary { margin-bottom: 0; border-bottom
 
 .log-line-refs-inline {
   margin-left: 8px;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: .03em;
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-bold);
   color: rgba(255,255,255,.4);
   white-space: nowrap;
 }
@@ -427,8 +417,8 @@ details.log-card:not([open]) .log-card-summary { margin-bottom: 0; border-bottom
 .log-line-refs-inline .log-line-ref { margin-left: 2px; }
 
 .log-crash-exc {
-  font-family: 'Courier New', Courier, monospace;
-  font-size: 12px;
+  font-family: var(--font-mono);
+  font-size: var(--fs-sm);
   color: #ffb3b3;
   overflow-wrap: anywhere;
 }
@@ -465,7 +455,7 @@ details.log-card:not([open]) .log-card-summary { margin-bottom: 0; border-bottom
 .log-issue.warn  .log-issue-header { background: rgba(255, 209, 139, .07); }
 
 .log-issue-icon {
-  font-size: 14px;
+  font-size: var(--fs-base);
   flex-shrink: 0;
   margin-top: 2px;
   line-height: 1;
@@ -476,9 +466,9 @@ details.log-card:not([open]) .log-card-summary { margin-bottom: 0; border-bottom
 .log-issue.warn  .log-issue-icon { color: var(--accent-2); }
 
 .log-issue-text {
-  font-size: 12.5px;
-  font-family: 'Courier New', Courier, monospace;
-  font-weight: 600;
+  font-size: var(--fs-sm);
+  font-family: var(--font-mono);
+  font-weight: var(--fw-semi);
   color: var(--text);
   line-height: 1.5;
   word-break: break-all;
@@ -490,14 +480,14 @@ details.log-card:not([open]) .log-card-summary { margin-bottom: 0; border-bottom
   align-items: center;
   gap: 4px;
   flex-shrink: 0;
-  font-size: 11px;
-  font-weight: 700;
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-medium);
   color: rgba(255,255,255,.35);
   margin-top: 2px;
 }
 
 .log-issue-toggle .bi {
-  font-size: 10px;
+  font-size: var(--fs-2xs);
   transition: transform .2s;
 }
 
@@ -514,9 +504,9 @@ details.log-card:not([open]) .log-card-summary { margin-bottom: 0; border-bottom
 
 .log-issue-stack pre {
   margin: 0;
-  font-family: 'Courier New', Courier, monospace;
-  font-size: 11.5px;
-  font-weight: 600;
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semi);
   color: rgba(255,255,255,.45);
   line-height: 1.6;
   white-space: pre-wrap;
@@ -538,15 +528,15 @@ details.log-card:not([open]) .log-card-summary { margin-bottom: 0; border-bottom
 }
 
 .log-full-wrap::-webkit-scrollbar { width: 6px; }
-.log-full-wrap::-webkit-scrollbar-thumb { background: rgba(255,255,255,.15); border-radius: 3px; }
+.log-full-wrap::-webkit-scrollbar-thumb { background: rgba(255,255,255,.15); border-radius: 0; }
 
 .log-full-line {
   display: flex;
   gap: 12px;
   padding: 2px 14px;
-  font-family: 'Courier New', Courier, monospace;
-  font-size: 11.5px;
-  font-weight: 600;
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semi);
   line-height: 1.65;
   border-left: 2px solid transparent;
 }
@@ -599,8 +589,8 @@ details.log-card:not([open]) .log-card-summary { margin-bottom: 0; border-bottom
 
 .log-truncated-note {
   padding: 8px 14px;
-  font-size: 11px;
-  font-weight: 700;
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-medium);
   color: rgba(255,255,255,.3);
   text-align: center;
   border-top: 1px solid rgba(255,255,255,.05);
@@ -611,14 +601,14 @@ details.log-card:not([open]) .log-card-summary { margin-bottom: 0; border-bottom
 .log-empty {
   text-align: center;
   padding: 28px 16px;
-  font-size: 13px;
-  font-weight: 700;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
   color: rgba(255,255,255,.3);
 }
 
 .log-empty .bi {
   display: block;
-  font-size: 28px;
+  font-size: var(--fs-xl);
   margin-bottom: 8px;
   opacity: .4;
 }
@@ -634,8 +624,8 @@ details.log-card:not([open]) .log-card-summary { margin-bottom: 0; border-bottom
   background: rgba(94, 230, 134, .10);
   border: 1px solid rgba(94, 230, 134, .25);
   color: #6fe89b;
-  font-size: 13px;
-  font-weight: 800;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-bold);
 }
 
 /* Crash report summary card ─────────────────────────────────────────────── */
@@ -653,22 +643,21 @@ details.log-card:not([open]) .log-card-summary { margin-bottom: 0; border-bottom
   gap: 12px;
   padding: 12px 16px;
   border-radius: var(--r-md);
-  background: rgba(255,255,255,.04);
-  border: 1px solid rgba(255,255,255,.07);
-  font-size: 13px;
-  font-weight: 600;
+  background: var(--slot);
+  border: 0;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semi);
   color: rgba(255,255,255,.65);
-  line-height: 1.6;
-}
+  line-height: 1.6; box-shadow: var(--bevel-in);}
 
 .log-crash-row > .bi {
-  font-size: 16px;
+  font-size: var(--fs-md);
   flex-shrink: 0;
   margin-top: 1px;
   color: var(--muted);
 }
 
-.log-crash-row strong { color: var(--text); font-weight: 800; }
+.log-crash-row strong { color: var(--text); font-weight: var(--fw-bold); }
 
 .log-crash-fix {
   background: rgba(111, 232, 155, .06);
@@ -695,8 +684,8 @@ details.log-card:not([open]) .log-card-summary { margin-bottom: 0; border-bottom
 
 .log-pack-intro p {
   margin: 0;
-  font-size: 13px;
-  font-weight: 600;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semi);
   color: var(--muted);
   line-height: 1.6;
 }
@@ -740,13 +729,13 @@ details.log-card:not([open]) .log-card-summary { margin-bottom: 0; border-bottom
 
 .log-pack-icon {
   color: #ff9090;
-  font-size: 15px;
+  font-size: var(--fs-base);
   flex-shrink: 0;
 }
 
 .log-pack-name {
-  font-size: 13px;
-  font-weight: 800;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-bold);
   color: var(--text);
   word-break: break-all;
   flex: 1;
@@ -759,8 +748,8 @@ details.log-card:not([open]) .log-card-summary { margin-bottom: 0; border-bottom
   border-radius: var(--r-pill);
   background: rgba(255,80,80,.18);
   border: 1px solid rgba(255,80,80,.25);
-  font-size: 11px;
-  font-weight: 800;
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-bold);
   color: #ff9090;
   white-space: nowrap;
   flex-shrink: 0;
@@ -773,8 +762,8 @@ details.log-card:not([open]) .log-card-summary { margin-bottom: 0; border-bottom
 }
 
 .log-pack-items {
-  font-size: 12px;
-  font-weight: 600;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semi);
   color: rgba(255,255,255,.45);
   line-height: 1.5;
   padding-left: 25px;
@@ -788,5 +777,5 @@ details.log-card:not([open]) .log-card-summary { margin-bottom: 0; border-bottom
   .log-upload-zone { padding: 32px 20px; }
   .log-stats-row { grid-template-columns: 1fr 1fr; }
   .log-card { padding: 16px 16px; }
-  .log-issue-text { font-size: 11.5px; }
+  .log-issue-text { font-size: var(--fs-xs); }
 }

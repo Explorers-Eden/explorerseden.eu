@@ -158,7 +158,7 @@ require_once __DIR__ . '/partials/ui.php';
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/styles/site.css?v=<?php echo filemtime(__DIR__.'/assets/styles/site.css'); ?>">
 <?php foreach ($pageStyles[$page] ?? [] as $sheet): ?>
   <link rel="stylesheet" href="/assets/styles/<?= $sheet ?>.css?v=<?= filemtime(__DIR__ . "/assets/styles/$sheet.css") ?>">
@@ -175,7 +175,7 @@ require_once __DIR__ . '/partials/ui.php';
       </a>
 
       <nav class="nav-links" id="nav-links" aria-label="Main navigation">
-        <div class="nav-dropdown<?= $navCur('smp') ?>">
+        <div class="nav-dropdown<?= $navCur('smp') ?>" data-tone="smp">
           <button class="nav-dropdown__trigger" type="button" aria-haspopup="true">
             <i class="bi bi-dpad-fill"></i><span class="nav-counter-text">Java SMP • <span class="sip animated-counter" data-ip="play.explorerseden.eu" data-port="25569">0</span> Playing</span> <i class="bi bi-chevron-down nav-dropdown__arrow"></i>
           </button>
@@ -189,7 +189,7 @@ require_once __DIR__ . '/partials/ui.php';
             <a href="/profile/" role="menuitem"<?= $navItem('profile') ?>><i class="bi bi-person-badge"></i> My SMP Profile</a>
           </div>
         </div>
-        <div class="nav-dropdown<?= $navCur('packs') ?>">
+        <div class="nav-dropdown<?= $navCur('packs') ?>" data-tone="packs">
           <button class="nav-dropdown__trigger" type="button" aria-haspopup="true">
             <i class="bi bi-box-seam"></i> Data Packs <i class="bi bi-chevron-down nav-dropdown__arrow"></i>
           </button>
@@ -203,7 +203,7 @@ require_once __DIR__ . '/partials/ui.php';
             <a target="_blank" rel="noreferrer" href="https://github.com/Explorers-Eden" role="menuitem"><i class="bi bi-github"></i> GitHub <i class="bi bi-box-arrow-up-right nav-dropdown__ext"></i></a>
           </div>
         </div>
-        <div class="nav-dropdown<?= $navCur('tools') ?>">
+        <div class="nav-dropdown<?= $navCur('tools') ?>" data-tone="tools">
           <button class="nav-dropdown__trigger" type="button" aria-haspopup="true">
             <i class="bi bi-tools"></i> Tools <i class="bi bi-chevron-down nav-dropdown__arrow"></i>
           </button>
@@ -214,7 +214,7 @@ require_once __DIR__ . '/partials/ui.php';
             <a href="/log-inspector/" role="menuitem"<?= $navItem('log-inspector') ?>><i class="bi bi-file-text"></i> Log Inspector</a>
           </div>
         </div>
-        <div class="nav-dropdown<?= $navCur('translate') ?>">
+        <div class="nav-dropdown<?= $navCur('translate') ?>" data-tone="translate">
           <button class="nav-dropdown__trigger" type="button" aria-haspopup="true">
             <i class="bi bi-translate"></i> Translate <i class="bi bi-chevron-down nav-dropdown__arrow"></i>
           </button>

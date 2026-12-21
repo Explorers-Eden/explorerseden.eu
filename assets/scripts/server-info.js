@@ -434,3 +434,14 @@
     select(location.hash.length > 1 ? decodeURIComponent(location.hash.slice(1)) : null, false);
   }).catch((e) => { $('in-main').innerHTML = `<p class="in-empty">${esc(e.message)}</p>`; });
 })();
+
+// The tab/search bar is sticky: give it a backdrop only while it is pinned, so it has no band at rest.
+// The observed area starts 1px below the bar's sticky top, so a pinned bar is never fully inside it.
+(() => {
+  const bar = document.getElementById('in-bar');
+  if (!bar || !('IntersectionObserver' in window)) return;
+  const top = parseFloat(getComputedStyle(bar).top) || 0;
+  new IntersectionObserver(([entry]) => {
+    bar.classList.toggle('is-stuck', entry.intersectionRatio < 1 && entry.boundingClientRect.top <= top + 1);
+  }, { rootMargin: `-${top + 1}px 0px 0px 0px`, threshold: [1] }).observe(bar);
+})();

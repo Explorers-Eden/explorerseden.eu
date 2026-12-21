@@ -2,7 +2,7 @@
    buttons and the notice come from the shared ee-* parts in site.css. */
 
 .translate-discord-notice { width: 100%; max-width: 700px; margin: 0 auto; align-items: center; }
-.translate-discord-notice > i { font-size: 20px; }
+.translate-discord-notice > i { font-size: var(--fs-lg); }
 
 .translate-loading,
 .translate-empty {
@@ -10,30 +10,21 @@
   color: var(--muted);
 }
 
-/* Exactly 3 fixed-width columns (not 3 equal shares of the row) so cards
-   stay the same size they always were - wide screens just leave the
-   leftover row space empty instead of stretching cards to fill it. */
+/* As many columns as fit - wide screens get more cards per row, not empty space */
 .translate-landing {
   display: grid;
-  grid-template-columns: repeat(3, minmax(280px, 320px));
-  justify-content: center;
+  grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
   gap: 1.1rem;
 }
 
-@media (max-width: 980px) {
-  .translate-landing { grid-template-columns: repeat(2, minmax(280px, 320px)); }
-}
 
-@media (max-width: 620px) {
-  .translate-landing { grid-template-columns: 1fr; justify-content: stretch; }
-}
 
 .translate-card {
   display: block;
   padding: 18px 20px;
   border-radius: var(--r-lg);
-  border: 1px solid var(--line-soft);
-  background: var(--surface-panel);
+  border: 2px solid var(--edge);
+  background: var(--glow), var(--surface-panel);
   box-shadow: var(--shadow-panel);
   backdrop-filter: blur(14px);
   text-decoration: none;
@@ -43,9 +34,8 @@
 
 .translate-card:hover {
   transform: translateY(-2px);
-  border-color: var(--hover-line);
-  background: color-mix(in srgb, var(--accent) 8%, var(--surface-panel));
-}
+  
+  background: color-mix(in srgb, var(--accent) 8%, var(--surface-panel)); box-shadow: inset 0 0 0 1px var(--rim-hot);}
 
 .translate-card__header {
   display: flex;
@@ -63,7 +53,7 @@
 .translate-card__header h3 {
   margin: 0;
   font-size: 1.05rem;
-  font-weight: 900;
+  font-weight: var(--fw-bold);
   line-height: 1.25;
   min-height: 2.5em;
   display: -webkit-box;
@@ -76,7 +66,7 @@
   flex: 0 0 auto;
   font-size: .76rem;
   color: var(--accent-2);
-  font-weight: 800;
+  font-weight: var(--fw-bold);
   white-space: nowrap;
   padding: 5px 12px;
   border-radius: var(--r-pill);
@@ -130,27 +120,14 @@
 }
 
 .translate-card__locales--voting .translate-card__locale-name {
-  font-weight: 650;
+  font-weight: var(--fw-semi);
   color: var(--text);
 }
 
 .translate-card__locales--voting .translate-card__locale-pct {
   color: var(--accent-2);
-  font-weight: 800;
+  font-weight: var(--fw-bold);
   letter-spacing: .01em;
-}
-
-.translate-progress-bar {
-  height: 6px;
-  border-radius: var(--r-pill);
-  background: rgba(255,255,255,.08);
-  overflow: hidden;
-}
-
-.translate-progress-bar__fill {
-  height: 100%;
-  background: linear-gradient(90deg, var(--accent), var(--accent-2));
-  border-radius: var(--r-pill);
 }
 
 /* Detail view */
@@ -177,7 +154,7 @@
 
 .translate-detail__header h2 {
   margin: 0;
-  font-weight: 900;
+  font-weight: var(--fw-bold);
   font-size: 1.4rem;
   letter-spacing: .01em;
   color: #fff;
@@ -220,8 +197,8 @@
   border-radius: var(--r-pill);
   padding: 0 34px 0 16px;
   font: inherit;
-  font-size: 13px;
-  font-weight: 750;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
   line-height: normal;
   box-shadow: var(--shadow-control);
   backdrop-filter: blur(10px);
@@ -275,10 +252,8 @@
   z-index: 2;
   text-align: left;
   padding: 13px;
-  font-size: 11px;
-  font-weight: 900;
-  letter-spacing: .07em;
-  text-transform: uppercase;
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-bold);
   color: var(--accent, #b6c8ff);
   background: rgba(5, 7, 13, .48);
   border-bottom: 1px solid rgba(255,255,255,.08);
@@ -295,7 +270,7 @@
   font-size: .84rem;
   line-height: 1.5;
   color: rgba(247,251,255,.92);
-  font-weight: 650;
+  font-weight: var(--fw-semi);
   vertical-align: top;
   overflow-wrap: anywhere;
   border-bottom: 1px solid rgba(255,255,255,.06);
@@ -307,7 +282,7 @@
 
 .translate-row__text {
   display: block;
-  font-weight: 900;
+  font-weight: var(--fw-bold);
   color: #fff;
   white-space: pre-line;
 }
@@ -317,7 +292,7 @@
   margin-top: .25rem;
   font-size: .68rem;
   color: var(--muted);
-  font-weight: 600;
+  font-weight: var(--fw-semi);
 }
 
 .translate-row__current {
@@ -327,7 +302,7 @@
 .translate-row__empty {
   color: var(--muted);
   font-style: italic;
-  font-weight: 600;
+  font-weight: var(--fw-semi);
 }
 
 .translate-row__outdated {
@@ -336,7 +311,7 @@
 }
 
 .translate-row__suggestions { text-align: center; }
-.translate-vote-none { color: var(--muted); font-style: italic; font-weight: 600; font-size: .78rem; }
+.translate-vote-none { color: var(--muted); font-style: italic; font-weight: var(--fw-semi); font-size: .78rem; }
 
 /* My/All Suggestions tables - deliberately separate from .translate-table's
    nth-child column widths, which are sized for that table's fixed 4 columns.
@@ -355,10 +330,8 @@
   z-index: 2;
   text-align: left;
   padding: 10px 13px;
-  font-size: 11px;
-  font-weight: 900;
-  letter-spacing: .07em;
-  text-transform: uppercase;
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-bold);
   color: var(--accent, #b6c8ff);
   background: rgba(5, 7, 13, .48);
   border-bottom: 1px solid rgba(255,255,255,.08);
@@ -386,7 +359,7 @@
   display: block;
   margin-top: .3rem;
   font-size: .68rem;
-  font-weight: 700;
+  font-weight: var(--fw-medium);
 }
 
 .translate-row__time-left { color: var(--accent-2); }
@@ -406,23 +379,20 @@
 }
 
 .translate-suggestions-btn {
-  background: rgba(255,255,255,.05);
-  border: 1px solid var(--line);
+  background: var(--btn-face), var(--surface-control);
+  border: 2px solid var(--edge);
   border-radius: var(--r-pill);
   padding: 5px 12px;
   color: var(--text);
   font: inherit;
   font-size: .74rem;
-  font-weight: 800;
+  font-weight: var(--fw-bold);
   cursor: pointer;
   white-space: nowrap;
-  transition: background .15s ease, border-color .15s ease;
-}
+  transition: background .15s ease, border-color .15s ease; box-shadow: var(--bevel-out);}
 
 .translate-suggestions-btn:hover {
-  background: color-mix(in srgb, var(--accent) 16%, rgba(10,28,40,.68));
-  border-color: color-mix(in srgb, var(--accent) 44%, transparent);
-}
+  background: color-mix(in srgb, var(--accent) 16%, rgba(10,28,40,.68)); box-shadow: inset 0 0 0 1px var(--rim-hot);}
 
 .translate-suggestions-btn .bi { color: var(--accent); margin-left: 2px; }
 
@@ -431,7 +401,7 @@
   align-items: center;
   gap: 5px;
   color: #7dd88a;
-  font-weight: 800;
+  font-weight: var(--fw-bold);
   font-size: .8rem;
 }
 
@@ -451,7 +421,7 @@
 
 .translate-suggestion__score {
   font-size: .78rem;
-  font-weight: 800;
+  font-weight: var(--fw-bold);
 }
 
 .translate-suggest-form {
@@ -504,16 +474,16 @@
   gap: 18px;
   padding: 12px 16px 12px 22px;
   border-radius: var(--r-pill);
-  background: rgba(5,7,13,.9);
-  border: 1px solid var(--line-control);
-  box-shadow: var(--shadow-pop);
+  background: var(--glow), var(--surface-panel);
+  border: 2px solid var(--edge);
+  box-shadow: var(--shadow-panel);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
 }
 
 .translate-bulk-bar #translate-bulk-count {
   font-size: .84rem;
-  font-weight: 800;
+  font-weight: var(--fw-bold);
   color: var(--text);
   white-space: nowrap;
 }
@@ -541,11 +511,11 @@
   width: min(640px, 92vw);
   max-height: min(720px, 84vh);
   padding: 22px 24px;
-  border: 1px solid var(--line);
+  border: 2px solid var(--edge);
   border-radius: var(--r-lg);
-  background: linear-gradient(160deg, var(--card-a), var(--card-b)), var(--glass);
+  background: var(--glow), var(--surface-panel);
   color: var(--text);
-  box-shadow: 0 24px 54px rgba(0,0,0,.4);
+  box-shadow: var(--shadow-panel);
 }
 
 .translate-modal::backdrop {
@@ -563,7 +533,7 @@
 .translate-modal__header h3 {
   margin: 0;
   font-size: 1rem;
-  font-weight: 800;
+  font-weight: var(--fw-bold);
   color: var(--muted);
   word-break: break-all;
 }
@@ -585,7 +555,7 @@
   margin: .5rem 0 1rem;
   padding-bottom: .75rem;
   border-bottom: 1px solid var(--line);
-  font-weight: 700;
+  font-weight: var(--fw-medium);
   font-size: 1.02rem;
   color: #fff;
   white-space: pre-line;
@@ -625,7 +595,7 @@
 
 .translate-suggestion__text {
   margin: 0;
-  font-weight: 650;
+  font-weight: var(--fw-semi);
   overflow-wrap: anywhere;
   white-space: pre-line;
 }
@@ -684,9 +654,8 @@
   padding: .3rem .65rem;
   font: inherit;
   font-size: .76rem;
-  font-weight: 700;
-  cursor: pointer;
-}
+  font-weight: var(--fw-medium);
+  cursor: pointer; box-shadow: var(--bevel-out);}
 
 .translate-edit-form__save {
   background: color-mix(in srgb, var(--accent) 18%, rgba(10,28,40,.68));
@@ -697,16 +666,15 @@
 .translate-edit-form__save:disabled { opacity: .5; cursor: not-allowed; }
 
 .translate-edit-form__cancel {
-  background: rgba(255,255,255,.05);
-  border: 1px solid var(--line);
-  color: var(--muted);
-}
+  background: var(--slot);
+  border: 0;
+  color: var(--muted); box-shadow: var(--bevel-in);}
 
 /* My Suggestions view */
 
 .translate-mine h2 {
   margin: 0 0 1rem;
-  font-weight: 900;
+  font-weight: var(--fw-bold);
   font-size: 1.4rem;
   letter-spacing: .01em;
   color: #fff;
@@ -717,7 +685,7 @@
   padding: 3px 10px;
   border-radius: var(--r-pill);
   font-size: .72rem;
-  font-weight: 800;
+  font-weight: var(--fw-bold);
   background: rgba(255,255,255,.06);
   color: var(--muted);
 }
@@ -730,5 +698,5 @@
 
 /* Pack title under the back link */
 .translate-detail > h2,
-.translate-mine > h2 { margin: 2px 0 14px; color: #fff; font-size: 22px; font-weight: 900; }
-.translate-detail__back { margin-bottom: 10px; font-size: 13px; font-weight: 800; }
+.translate-mine > h2 { margin: 2px 0 14px; color: #fff; font-size: var(--fs-lg); font-weight: var(--fw-bold); }
+.translate-detail__back { margin-bottom: 10px; font-size: var(--fs-sm); font-weight: var(--fw-bold); }

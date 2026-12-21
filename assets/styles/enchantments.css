@@ -8,17 +8,17 @@
 .enchantments-table td:last-child { border-right: 0; }
 .enchantments-table thead th {
   position: sticky; top: 0; z-index: 2;
-  color: var(--muted); background: rgba(5,7,13,.48); backdrop-filter: blur(12px);
-  font-size: 11px; font-weight: 900; letter-spacing: .07em; text-transform: uppercase;
-  border-bottom: 1px solid var(--line-soft);
+  color: var(--faint); background: rgba(8,11,20,.88); backdrop-filter: blur(12px);
+  font-size: var(--fs-xs); font-weight: var(--fw-bold);
+  border-bottom: 2px solid var(--edge);
 }
 .enchantments-table thead th:nth-child(1){width:13%}.enchantments-table thead th:nth-child(2){width:24%}.enchantments-table thead th:nth-child(3){width:8%;text-align:center}.enchantments-table thead th:nth-child(4){width:16%}.enchantments-table thead th:nth-child(5){width:13%}.enchantments-table thead th:nth-child(6){width:14%}.enchantments-table thead th:nth-child(7){width:12%}
-.enchantments-table td { color: rgba(247,251,255,.92); font-size: .84rem; font-weight: 650; line-height: 1.55; }
+.enchantments-table td { color: rgba(247,251,255,.92); font-size: .84rem; font-weight: var(--fw-semi); line-height: 1.55; }
 .enchantments-table tbody tr:last-child td { border-bottom: 0; }
 .enchantments-table tbody tr:hover td { background: color-mix(in srgb, var(--accent) 7%, transparent); }
-.enchantments-table td.name-cell { color: #fff; font-weight: 900; }
+.enchantments-table td.name-cell { color: #fff; font-weight: var(--fw-bold); }
 .enchantments-table td.level-cell { text-align: center; }
-.enchantments-table td.level-cell span { display: inline-flex; align-items: center; justify-content: center; min-width: 32px; padding: 4px 11px; border-radius: var(--r-pill); background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.18); font-family: 'Cinzel', Georgia, 'Times New Roman', serif; font-weight: 700; font-size: 13px; color: rgba(255,255,255,.92); letter-spacing: .12em; text-shadow: 0 1px 3px rgba(0,0,0,.7); box-shadow: inset 0 1px 0 rgba(255,255,255,.10), 0 2px 8px rgba(0,0,0,.22); }
+.enchantments-table td.level-cell span { display: inline-flex; align-items: center; justify-content: center; min-width: 32px; padding: 4px 11px; border-radius: var(--r-pill); background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.18); font-family: var(--font-sans); font-weight: var(--fw-medium); font-size: var(--fs-sm); color: rgba(255,255,255,.92); text-shadow: 0 1px 3px rgba(0,0,0,.7); box-shadow: inset 0 1px 0 rgba(255,255,255,.10), 0 2px 8px rgba(0,0,0,.22); }
 
 .sort-button { display: inline-flex; align-items: center; gap: 6px; padding: 0; border: 0; background: transparent; color: inherit; font: inherit; font-weight: inherit; letter-spacing: inherit; text-transform: inherit; cursor: pointer; transition: color var(--ease); }
 .sort-button .bi { opacity: .55; transition: opacity var(--ease); }
@@ -30,6 +30,6 @@
 .applicable-item { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; padding: 4px 10px; border-radius: var(--r-pill); background: rgba(5,7,13,.38); border: 1px solid rgba(255,255,255,.10); backdrop-filter: blur(8px); }
 .applicable-item--any { color: var(--accent-2); }
 .applicable-cell img { width: 22px; height: 22px; object-fit: contain; vertical-align: middle; filter: drop-shadow(0 3px 6px rgba(0,0,0,.4)); }
-.applicable-cell span { font-size: 11px; font-weight: 850; }
-.data-pack-link { color: var(--accent); font-weight: 900; text-decoration: none; overflow-wrap: normal; }
+.applicable-cell span { font-size: var(--fs-xs); font-weight: var(--fw-bold); }
+.data-pack-link { color: var(--accent); font-weight: var(--fw-bold); text-decoration: none; overflow-wrap: normal; }
 .data-pack-link:hover { color: #fff; text-decoration: underline; }
